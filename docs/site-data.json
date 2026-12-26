@@ -108,6 +108,12 @@
   ],
   "selectedPublications": [
     {
+      "citation": "Xing J. et al. Time-resolved metagenomics reveals microbiome\u2013resistome crosstalk and population-genomic turnover in a One Health ecosystem.",
+      "venue": "PNAS 123(52), e2619915123 (2026)",
+      "url": "https://www.pnas.org/doi/full/10.1073/pnas.2619915123",
+      "role": "Co-corresponding author and joint senior author"
+    },
+    {
       "citation": "Zhao J. et al. PhageGE: an interactive web platform for exploratory analysis and visualization of bacteriophage genomes.",
       "venue": "GigaScience"
     },
@@ -122,10 +128,6 @@
     {
       "citation": "Zhao J. et al. Comparative metabolomics reveals key pathways associated with the synergistic activity of polymyxin B and rifampicin combination against multidrug-resistant Acinetobacter baumannii.",
       "venue": "Biochemical Pharmacology"
-    },
-    {
-      "citation": "Zhao J. et al. Genome-scale metabolic modeling reveals metabolic alterations of multidrug-resistant Acinetobacter baumannii in a murine bloodstream infection model.",
-      "venue": "Microorganisms"
     }
   ],
   "grants": [

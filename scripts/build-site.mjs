@@ -99,13 +99,15 @@ const projectCards = data.projects
   .join("");
 
 const publications = data.selectedPublications
-  .map(
-    (publication) => `
+  .map(({ citation, venue, url, role }) => {
+    const reference = url ? `<a href="${esc(url)}">${esc(citation)}</a>` : esc(citation);
+    const credit = role ? `<span><strong>${esc(data.shortName)}</strong> &middot; ${esc(role)}</span>` : "";
+    return `
       <li>
-        <p>${esc(publication.citation)}</p>
-        <span>${esc(publication.venue)}</span>
-      </li>`
-  )
+        <p>${reference}</p>
+        <span>${esc(venue)}</span>${credit}
+      </li>`;
+  })
   .join("");
 
 const grants = data.grants
