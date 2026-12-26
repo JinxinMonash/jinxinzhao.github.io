@@ -4,7 +4,7 @@ import path from "node:path";
 const root = process.cwd();
 const data = JSON.parse(readFileSync(path.join(root, "src/site-data.json"), "utf8"));
 const outDir = path.join(root, "docs");
-const assetVersion = "20260916-email-icons";
+const assetVersion = "20261226-publications";
 
 mkdirSync(path.join(outDir, "assets"), { recursive: true });
 copyFileSync(path.join(root, "src/site-data.json"), path.join(outDir, "site-data.json"));
@@ -99,15 +99,14 @@ const projectCards = data.projects
   .join("");
 
 const publications = data.selectedPublications
-  .map(({ citation, venue, url, role }) => {
-    const reference = url ? `<a href="${esc(url)}">${esc(citation)}</a>` : esc(citation);
-    const credit = role ? `<span><strong>${esc(data.shortName)}</strong> &middot; ${esc(role)}</span>` : "";
-    return `
+  .map(
+    ({ title, authors, venue, url, role }) => `
       <li>
-        <p>${reference}</p>
-        <span>${esc(venue)}</span>${credit}
-      </li>`;
-  })
+        <p><a href="${esc(url)}">${esc(title)}</a></p>
+        <span>${esc(authors)} ${esc(venue)}</span>
+        <span><strong>${esc(data.shortName)}</strong> &middot; ${esc(role)}</span>
+      </li>`
+  )
   .join("");
 
 const grants = data.grants
@@ -211,8 +210,7 @@ const html = `<!doctype html>
 
     <section class="section split" id="publications">
       <div class="section-heading">
-        <p class="eyebrow">Publications</p>
-        <h2>Selected first, co-first and corresponding-author work.</h2>
+        <h2>Selected publications</h2>
         <p>See the full publication list on <a href="${esc(data.links[0].url)}">Google Scholar</a>.</p>
       </div>
       <ol class="publication-list">${publications}</ol>

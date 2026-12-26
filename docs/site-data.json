@@ -108,26 +108,39 @@
   ],
   "selectedPublications": [
     {
-      "citation": "Xing J. et al. Time-resolved metagenomics reveals microbiome\u2013resistome crosstalk and population-genomic turnover in a One Health ecosystem.",
+      "title": "Time-resolved metagenomics reveals microbiome\u2013resistome crosstalk and population-genomic turnover in a One Health ecosystem",
+      "authors": "Xing J. et al.",
       "venue": "PNAS 123(52), e2619915123 (2026)",
       "url": "https://www.pnas.org/doi/full/10.1073/pnas.2619915123",
-      "role": "Co-corresponding author and joint senior author"
+      "role": "Co-corresponding author and joint senior author (equal contribution)"
     },
     {
-      "citation": "Zhao J. et al. PhageGE: an interactive web platform for exploratory analysis and visualization of bacteriophage genomes.",
-      "venue": "GigaScience"
+      "title": "PhageGE: an interactive web platform for exploratory analysis and visualization of bacteriophage genomes",
+      "authors": "Zhao J. et al.",
+      "venue": "GigaScience 13, giae074 (2024)",
+      "url": "https://doi.org/10.1093/gigascience/giae074",
+      "role": "First author and co-corresponding author"
     },
     {
-      "citation": "Zhao J. et al. Model-informed dose optimisation of polymyxin-rifampicin combination therapy against multidrug-resistant Acinetobacter baumannii.",
-      "venue": "International Journal of Antimicrobial Agents"
+      "title": "Model-informed dose optimisation of polymyxin-rifampicin combination therapy against multidrug-resistant Acinetobacter baumannii",
+      "authors": "Zhao J. et al.",
+      "venue": "International Journal of Antimicrobial Agents 62(3), 106902 (2023)",
+      "url": "https://doi.org/10.1016/j.ijantimicag.2023.106902",
+      "role": "First author"
     },
     {
-      "citation": "Zhao J. et al. Polymyxin dose tunes the evolutionary dynamics of resistance in multidrug-resistant Acinetobacter baumannii.",
-      "venue": "Clinical Microbiology and Infection"
+      "title": "Polymyxin dose tunes the evolutionary dynamics of resistance in multidrug-resistant Acinetobacter baumannii",
+      "authors": "Zhao J. et al.",
+      "venue": "Clinical Microbiology and Infection 28(7), 1026.e1\u20131026.e5 (2022)",
+      "url": "https://doi.org/10.1016/j.cmi.2022.02.043",
+      "role": "First author"
     },
     {
-      "citation": "Zhao J. et al. Comparative metabolomics reveals key pathways associated with the synergistic activity of polymyxin B and rifampicin combination against multidrug-resistant Acinetobacter baumannii.",
-      "venue": "Biochemical Pharmacology"
+      "title": "Comparative metabolomics reveals key pathways associated with the synergistic activity of polymyxin B and rifampicin combination against multidrug-resistant Acinetobacter baumannii",
+      "authors": "Zhao J. et al.",
+      "venue": "Biochemical Pharmacology 184, 114400 (2021)",
+      "url": "https://doi.org/10.1016/j.bcp.2020.114400",
+      "role": "First author"
     }
   ],
   "grants": [

@@ -365,6 +365,10 @@ h1 {
   gap: 14px;
 }
 
+#publications {
+  scroll-margin-top: 1.5rem;
+}
+
 .publication-list li {
   padding-bottom: 16px;
   border-bottom: 1px solid var(--line);
@@ -372,6 +376,16 @@ h1 {
 
 .publication-list p {
   margin: 0 0 4px;
+}
+
+.publication-list a {
+  font-weight: 600;
+  text-decoration-color: var(--line);
+}
+
+.publication-list a:hover,
+.publication-list a:focus-visible {
+  text-decoration-color: currentColor;
 }
 
 .grant-list li {
@@ -505,6 +519,10 @@ h1 {
 }
 
 @media (max-width: 680px) {
+  #publications {
+    scroll-margin-top: 5.75rem;
+  }
+
   .nav {
     align-items: flex-start;
     flex-direction: column;
